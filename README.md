@@ -116,3 +116,7 @@ one root run per turn (tagged with user role and session), with child runs for e
 each LLM call, the research subgraph and every parallel batch, the `hybrid_search` retriever runs
 (documents with dense/sparse/rerank scores) and tool calls. Thumbs up/down in the UI is attached to
 the turn's run as `user_score` feedback. Logs are structured JSON carrying the same request id.
+
+## License
+
+[MIT](LICENSE). Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md).
